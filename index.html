@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prince Verma | Video Editor &amp; Visual Storyteller</title>
+<meta name="description" content="Prince Verma – professional video editor and photo editor. Cinematic edits, reels, promotional videos, VFX and photo manipulation.">
+<meta name="theme-color" content="#07020d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alice&family=Lora:ital,wght@0,500;0,700;1,500;1,700&family=Montserrat:wght@800&family=Permanent+Marker&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="sparks" aria-hidden="true"></canvas>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#home" class="brand">| Video Editor</a>
+  <nav class="links" id="links" aria-label="Main">
+    <a href="#home">Home</a>
+    <a href="#work">My Work</a>
+    <a href="#about">About Me</a>
+    <a href="#service">Service</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="socials">
+    <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" data-social="instagram">
+      <svg viewBox="0 0 24 24"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fd5"/><stop offset=".5" stop-color="#ff543e"/><stop offset="1" stop-color="#c837ab"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#ig)"/><circle cx="12" cy="12" r="4.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="#fff"/></svg>
+    </a>
+    <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube" data-social="youtube">
+      <svg viewBox="0 0 24 24"><rect x="1.5" y="4.5" width="21" height="15" rx="4.5" fill="#ff0000"/><path d="M10 8.8v6.4l5.6-3.2z" fill="#fff"/></svg>
+    </a>
+    <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn" data-social="linkedin">
+      <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3" fill="#0a66c2"/><path d="M6.5 10h2.3v7.5H6.5zM7.65 6.4a1.35 1.35 0 1 1 0 2.7 1.35 1.35 0 0 1 0-2.7zM10.4 10h2.2v1c.4-.7 1.3-1.2 2.4-1.2 2.3 0 2.8 1.5 2.8 3.5v4.2h-2.3v-3.7c0-.9 0-2-1.2-2s-1.4.9-1.4 1.9v3.8h-2.3z" fill="#fff"/></svg>
+    </a>
+    <a href="mailto:designerprince31@gmail.com" aria-label="Email">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="2.5" y="4.5" width="19" height="15" rx="1.5"/><path d="m3 6 9 7 9-7"/></svg>
+    </a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HOME ============ -->
+<section class="hero" id="home">
+  <div class="hero-bg" style="background-image:url(assets/smoke.jpg)"></div>
+  <img class="film" src="assets/film.webp" alt="" aria-hidden="true">
+  <img class="timeline" src="assets/timeline.jpg" alt="" aria-hidden="true">
+
+  <div class="hero-title" aria-hidden="true">
+    <span class="giant">PRINCE</span>
+    <span class="brush">Editor</span>
+  </div>
+  <h1 class="sr">Prince Verma – Video Editor</h1>
+
+  <div class="hero-info">
+    <div class="name-line"><i></i><span>Prince Verma</span><i></i></div>
+    <p class="role">Video Editor &amp; Visual Storyteller</p>
+    <p class="tagline">“Turning Ideas Into Visual Experiences”</p>
+    <div class="cta">
+      <button class="glow-btn" id="showreelBtn"><span class="play">▶</span> Watch Showreel</button>
+      <a class="glow-btn" href="#work">View My Work <span class="arr">↗</span></a>
+    </div>
+  </div>
+
+  <p class="foot-l">• Professional Video Editor Services</p>
+  <p class="foot-r">Lets Create Something Amazing Together</p>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="work" id="work">
+  <div class="aurora" style="background-image:url(assets/aurora.jpg)"></div>
+  <div class="sec-head">
+    <h2 class="big"><span>My Creative</span> <em>Work</em></h2>
+    <p class="sub">Professional <b class="v">Video Editing</b> <b class="p">&amp;</b> Photo Manipulation.</p>
+    <div class="crown"><i></i><svg viewBox="0 0 40 28" width="34"><path d="M3 24 1 6l9 8 10-12 10 12 9-8-2 18z" fill="none" stroke="#ff4f8b" stroke-width="2.4" stroke-linejoin="round"/></svg><i></i></div>
+    <p class="sub2">Every Image <b>Deserves a Creative</b> Touch.</p>
+  </div>
+
+  <div class="filters" id="filters" role="tablist" aria-label="Filter work">
+    <button class="on" data-f="all">All</button>
+    <button data-f="reel">Reels</button>
+    <button data-f="video">Videos</button>
+  </div>
+
+  <div class="grid" id="grid"></div>
+  <p class="hint">Click any frame to play the video.</p>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="portrait">
+    <div class="ring"></div>
+    <img src="assets/profile.jpg" alt="Prince Verma wearing headphones">
+    <div class="tools">
+      <span class="tool pr">Pr</span><b>✦</b><span class="tool ae">Ae</span><b>✦</b>
+      <span class="tool cc" aria-label="CapCut"><svg viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16 22 6M8 16l14 10M8 32l14-10M8 32l14 10M28 10v28M28 10l12 9M28 38l12-9"/></svg></span>
+    </div>
+  </div>
+
+  <div class="about-body">
+    <h2 class="big"><span>About</span> <em>Me</em></h2>
+    <p class="motto">Dream <i>✦</i> Edit <i>✦</i> Create</p>
+    <h3 class="hi">Hi, I’m <em>Prince Verma</em></h3>
+    <p class="hi2">Video Editor &amp; Photo Editor</p>
+    <p class="txt">I’m a creative video and photo editor passionate about transforming ordinary visuals into <mark>eye-catching content.</mark></p>
+    <p class="txt">I focus on clean editing, engaging visuals, smooth transitions and creative presentation to make <mark>every project stand out.</mark></p>
+
+    <div class="approach">
+      <h4>My Creative Approach</h4>
+      <ul>
+        <li><svg viewBox="0 0 40 40"><path d="M4 14h32v22H4zM4 14l5-9h6l-5 9M16 14l5-9h6l-5 9M28 14l5-9" /><path d="M17 20v10l9-5z" fill="currentColor"/></svg>Creative<br>Video Editing</li>
+        <li><svg viewBox="0 0 40 40"><rect x="5" y="6" width="30" height="28" rx="4"/><circle cx="14" cy="15" r="3" fill="currentColor"/><path d="m6 31 10-9 7 6 5-4 7 7" /></svg>Photo<br>Manipulation</li>
+        <li class="solid"><svg viewBox="0 0 40 40"><rect x="3" y="7" width="34" height="26" rx="6" fill="currentColor" stroke="none"/><path d="M16 14v12l10-6z" fill="#07020d" stroke="none"/></svg>Social Media<br>Content</li>
+        <li><svg viewBox="0 0 40 40"><path d="M5 16v8l6 1 15 8V8L11 15zM11 25l2 9h4l-2-8M31 13l5-3M32 20h5M31 27l5 3"/></svg>Promotional<br>Videos</li>
+        <li><svg viewBox="0 0 40 40"><path d="m6 35 20-20 4 4L10 39zM27 5v6M24 8h6M34 12v4M32 14h4M33 24v5M31 26.500h4"/></svg>Visual Effects<br>&amp; Transitions</li>
+      </ul>
+      <h4 class="goal">My Goal</h4>
+      <p class="goal-t">To deliver creative, professional and visually appealing edits that bring every project to life.</p>
+      <p class="lets">Let’s create something <b>amazing</b> together</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICE ============ -->
+<section class="service" id="service">
+  <div class="sec-head">
+    <h2 class="big"><span>My</span> <em>Service</em></h2>
+    <p class="sub3">Turn Your <b>Ideas</b> Into Stunning <b>Visuals</b></p>
+    <p class="sub4">I Offer Professional Video &amp; Photo Editing Services to bring your vision to life<br>with <b>creativity</b>, <b>quality</b> and <b>perfection.</b></p>
+  </div>
+
+  <div class="cards">
+    <article class="card"><svg viewBox="0 0 48 48"><path d="M5 18h38v24H5zM5 18l6-11h7l-6 11M19 18l6-11h7l-6 11M33 18l6-11h4" /><path d="M20 25v11l10-5.500z" fill="currentColor"/></svg><h3>Video <em>Editing</em></h3><p>Cinematic &amp; Engaging video edits for Youtube, Reels &amp; more</p></article>
+    <article class="card"><svg viewBox="0 0 48 48"><rect x="4" y="12" width="40" height="28" rx="5"/><path d="M16 12l3-6h10l3 6"/><circle cx="24" cy="26" r="8"/><circle cx="24" cy="26" r="3.5"/></svg><h3>Photo <em>Editing</em></h3><p>Professional Photo Editing, enhancement &amp; Manipulation.</p></article>
+    <article class="card"><svg viewBox="0 0 48 48"><path d="m6 42 24-24 5 5L11 47zM35 4v8M31 8h8M42 16v5M39.5 18.500h5M40 30v6M37 33h6"/></svg><h3>Creative <em>Edits</em></h3><p>Unique and aesthetic edits with premium effects.</p></article>
+    <article class="card"><svg viewBox="0 0 48 48"><path d="M5 20v9l7 1 18 10V10L12 19zM12 30l3 11h5l-3-10M36 14l6-4M37 24h7M36 34l6 4"/></svg><h3>Promotional <em>Video</em></h3><p>Boost your brand with high-quality promotional videos.</p></article>
+    <article class="card"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="4"/><circle cx="24" cy="12" r="3.5"/><circle cx="24" cy="36" r="3.5"/><circle cx="12" cy="24" r="3.5"/><circle cx="36" cy="24" r="3.5"/></svg><h3>Visual <em>Effects</em></h3><p>Advanced VFX &amp; smooth transitions for a next-level look.</p></article>
+  </div>
+
+  <div class="why-row">
+    <div class="why">
+      <h3>Why <em>Choose Me?</em></h3>
+      <ul>
+        <li>Creative &amp; Professional Work</li>
+        <li>On-Time Delivery</li>
+        <li>Unlimited Revisions</li>
+        <li>Affordable Pricing</li>
+        <li>100% Clear Satisfaction</li>
+      </ul>
+    </div>
+    <div class="script" aria-hidden="false">
+      <span class="s1">Let’s Create</span>
+      <span class="s2">Something <em>Amazing</em> Together</span>
+      <span class="heart">♥</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="sec-head">
+    <h2 class="big"><span>Contact</span></h2>
+    <p class="sub3">Let’s Stay <b>Connected</b></p>
+    <p class="sub4">Have a project in mind? Let’s turn your ideas into something amazing together.</p>
+  </div>
+
+  <div class="contact-wrap">
+    <div class="info">
+      <a class="row" href="mailto:designerprince31@gmail.com">
+        <span class="ic"><svg viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg></span>
+        <span><small>Email Me</small>designerprince31@gmail.com</span>
+      </a>
+      <a class="row" href="https://wa.me/918887535524" target="_blank" rel="noopener">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+        <span><small>Call/WhatsApp</small>+91 88875 35524</span>
+      </a>
+      <div class="row">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+        <span><small>Location</small>Jhansi, Uttar Pradesh, India</span>
+      </div>
+      <p class="follow">Follow Me On</p>
+      <div class="socials big-s">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" data-social="instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#ig)"/><circle cx="12" cy="12" r="4.6" fill="none" stroke="#fff" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="#fff"/></svg></a>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube" data-social="youtube"><svg viewBox="0 0 24 24"><rect x="1.5" y="4.5" width="21" height="15" rx="4.5" fill="#ff0000"/><path d="M10 8.800v6.400l5.6-3.200z" fill="#fff"/></svg></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn" data-social="linkedin"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3" fill="#0a66c2"/><path d="M6.5 10h2.300v7.500H6.500zM7.650 6.400a1.350 1.350 0 1 1 0 2.7 1.350 1.350 0 0 1 0-2.700zM10.4 10h2.200v1c.4-.7 1.3-1.2 2.4-1.2 2.3 0 2.8 1.5 2.8 3.500v4.200h-2.300v-3.700c0-.9 0-2-1.2-2s-1.4.9-1.4 1.900v3.800h-2.300z" fill="#fff"/></svg></a>
+      </div>
+    </div>
+
+    <form class="form" id="form" novalidate>
+      <h3>Send a Message</h3>
+      <div class="two">
+        <label>Your Name<input name="name" type="text" required autocomplete="name"></label>
+        <label>Your Email<input name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <label>Subject<input name="subject" type="text" required></label>
+      <label>Your Message<textarea name="message" rows="5" required></textarea></label>
+      <button class="glow-btn solid-btn" type="submit">Send Message</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+
+  <p class="thanks">Thanks for visiting my portfolio</p>
+</section>
+
+</main>
+
+<!-- ============ VIDEO LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Video player" hidden>
+  <button class="close" id="lbClose" aria-label="Close video">✕</button>
+  <div class="lb-inner" id="lbInner"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

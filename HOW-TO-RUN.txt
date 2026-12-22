@@ -1,0 +1,6 @@
+1. Unzip this folder.
+2. Copy your video files into the "videos" folder (names are in videos/README.txt).
+3. Double-click index.html to view it on your computer.
+4. Edit script.js (top section) to add your Instagram / YouTube / LinkedIn links.
+5. To put it online for free: drag this whole folder onto https://app.netlify.com/drop
+   (or use GitHub Pages / Vercel).
